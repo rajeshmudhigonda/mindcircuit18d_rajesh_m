@@ -5,7 +5,7 @@
 
     <groupId>com.example</groupId>
     <artifactId>devops</artifactId>
-    <version>24.33.0</version>
+    <version>24.033.0</version>
     <packaging>war</packaging>
 
 	<properties>
