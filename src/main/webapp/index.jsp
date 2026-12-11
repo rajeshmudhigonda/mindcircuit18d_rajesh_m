@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>Rajesh Mudhigonda DEVOPS</h1>
+<h1>Rajesh Mudhigonda</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE
