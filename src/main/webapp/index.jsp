@@ -4,10 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Rajesh | DevOps Engineer</title>
-    <meta name="version" content="2.0">
-    <meta name="description" content="Rajesh's DevOps portfolio showcasing AWS, Linux, Jenkins, Docker, Git and CI/CD projects.">
+    <title>Devi | Personal Portfolio</title>
+    <meta name="version" content="1.0">
 
     <style>
         * {
@@ -17,198 +15,311 @@
             scroll-behavior: smooth;
         }
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f1f5ff;
-            color: #10264a;
-            line-height: 1.6;
+        :root {
+            --bg: #0b1020;
+            --card: #151d35;
+            --primary: #a78bfa;
+            --secondary: #22d3ee;
+            --white: #f8fafc;
+            --muted: #a6b0c5;
         }
 
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--white);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* Navigation */
         nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 20px 7%;
-            background: #071a38;
-            flex-wrap: wrap;
-            gap: 20px;
+            padding: 18px 8%;
+            background: rgba(11, 16, 32, 0.92);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid #ffffff12;
         }
 
         .logo {
-            font-size: 28px;
-            font-weight: bold;
-            color: white;
+            font-size: 27px;
+            font-weight: 800;
+            color: var(--white);
         }
 
         .logo span {
-            color: #ffca18;
+            color: var(--primary);
         }
 
         nav ul {
             display: flex;
+            gap: 28px;
             list-style: none;
-            gap: 24px;
-            flex-wrap: wrap;
         }
 
         nav a {
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
+            color: var(--muted);
+            font-weight: 600;
+            transition: 0.3s;
         }
 
         nav a:hover {
-            color: #ffca18;
+            color: var(--secondary);
         }
 
+        /* Hero */
         .hero {
-            min-height: 570px;
-            padding: 75px 7%;
+            min-height: 88vh;
+            padding: 80px 8%;
             display: flex;
-            align-items: center;
             justify-content: space-between;
-            gap: 40px;
+            align-items: center;
+            gap: 55px;
             flex-wrap: wrap;
-            background: linear-gradient(120deg, #09264e, #0759dc, #3910a5);
-            color: white;
+            background:
+                radial-gradient(circle at 80% 35%, #6d28d922, transparent 35%),
+                radial-gradient(circle at 15% 75%, #0891b222, transparent 35%);
         }
 
         .hero-content {
             flex: 1 1 350px;
         }
 
+        .tagline {
+            display: inline-block;
+            padding: 7px 15px;
+            border: 1px solid #a78bfa66;
+            border-radius: 30px;
+            color: var(--secondary);
+            background: #a78bfa0c;
+            margin-bottom: 24px;
+        }
+
         .hero h1 {
-            font-size: clamp(40px, 6vw, 70px);
-            line-height: 1.15;
-            margin-bottom: 15px;
-        }
-
-        .hero h1 span {
-            color: #ffca18;
-            display: block;
-        }
-
-        .hero h2 {
-            font-size: 28px;
+            font-size: clamp(48px, 7vw, 82px);
+            line-height: 1.12;
             margin-bottom: 20px;
         }
 
+        .gradient-text {
+            background: linear-gradient(90deg, #a78bfa, #22d3ee);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero h2 {
+            color: var(--muted);
+            font-size: clamp(20px, 3vw, 28px);
+            margin-bottom: 18px;
+        }
+
         .hero p {
-            font-size: 18px;
-            color: #e0eaff;
-            margin-bottom: 28px;
+            max-width: 550px;
+            color: var(--muted);
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
         }
 
         .btn {
             display: inline-block;
-            background: #ffca18;
-            color: #071a38;
             padding: 13px 25px;
-            border-radius: 30px;
-            font-weight: bold;
-            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 700;
             transition: 0.3s;
         }
 
+        .btn-primary {
+            background: linear-gradient(100deg, #8b5cf6, #06b6d4);
+            color: white;
+        }
+
+        .btn-outline {
+            color: var(--white);
+            border: 1px solid #64748b;
+        }
+
         .btn:hover {
-            background: white;
-            transform: translateY(-3px);
+            transform: translateY(-4px);
+            box-shadow: 0 10px 30px #8b5cf633;
         }
 
-        .hero-art {
-            flex: 1 1 280px;
-            text-align: center;
-            padding: 20px;
+        /* Profile graphic */
+        .profile-art {
+            flex: 0 1 340px;
+            min-height: 340px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
         }
 
-        .infinity {
-            font-size: clamp(110px, 17vw, 190px);
+        .orbit {
+            width: 290px;
+            height: 290px;
+            border: 2px solid #a78bfa55;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: rotate 18s linear infinite;
+            box-shadow: 0 0 70px #8b5cf622;
+        }
+
+        .avatar {
+            width: 215px;
+            height: 215px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #7c3aed, #0891b2);
+            font-size: 90px;
+            font-weight: 800;
+            box-shadow: 0 0 55px #8b5cf655;
+            animation: rotateBack 18s linear infinite;
+        }
+
+        .floating {
+            position: absolute;
+            padding: 12px 17px;
+            background: var(--card);
+            border: 1px solid #ffffff20;
+            border-radius: 12px;
             font-weight: bold;
-            line-height: 1.2;
-            color: #37d4ff;
-            text-shadow: 7px 7px 0 #8b3dff;
+            box-shadow: 0 8px 25px #0005;
         }
 
-        .hero-art h3 {
-            margin-top: 15px;
-            font-size: 22px;
+        .float-one {
+            top: 30px;
+            right: 0;
         }
 
-        .tools {
-            font-size: 38px;
-            margin: 20px 0;
+        .float-two {
+            bottom: 35px;
+            left: 0;
         }
 
-        section:not(.hero) {
-            padding: 65px 7%;
+        @keyframes rotate {
+            to { transform: rotate(360deg); }
         }
 
-        .section-title {
+        @keyframes rotateBack {
+            to { transform: rotate(-360deg); }
+        }
+
+        /* General sections */
+        section.content-section {
+            padding: 85px 8%;
+        }
+
+        .section-heading {
             text-align: center;
-            font-size: 34px;
-            margin-bottom: 35px;
+            margin-bottom: 45px;
         }
 
-        .skills {
+        .section-heading small {
+            color: var(--secondary);
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .section-heading h2 {
+            font-size: clamp(30px, 4vw, 43px);
+            margin-top: 8px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            margin-top: 10px;
+        }
+
+        /* About */
+        .about-box {
+            max-width: 850px;
+            margin: auto;
+            padding: 35px;
+            background: linear-gradient(135deg, #151d35, #111a30);
+            border: 1px solid #ffffff12;
+            border-radius: 22px;
             text-align: center;
         }
 
-        .skill-grid {
+        .about-box p {
+            color: var(--muted);
+        }
+
+        /* Skills */
+        .skills-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-            gap: 22px;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 20px;
         }
 
         .skill-card {
-            background: white;
+            background: var(--card);
             padding: 28px 20px;
-            border-radius: 15px;
-            box-shadow: 0 5px 18px #142c5012;
+            border-radius: 18px;
+            border: 1px solid #ffffff10;
             transition: 0.3s;
         }
 
         .skill-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 10px 25px #142c5025;
+            transform: translateY(-7px);
+            border-color: var(--primary);
         }
 
         .skill-icon {
-            font-size: 42px;
+            font-size: 38px;
             margin-bottom: 12px;
         }
 
         .skill-card h3 {
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
 
         .skill-card p {
-            color: #596780;
+            font-size: 14px;
+            color: var(--muted);
         }
 
-        .about {
-            background: white;
-            text-align: center;
-        }
-
-        .about p {
-            max-width: 780px;
-            margin: auto;
-            color: #53627b;
-            font-size: 17px;
-        }
-
-        .projects {
-            text-align: center;
+        /* Projects */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
         }
 
         .project-card {
-            max-width: 800px;
-            margin: auto;
-            padding: 32px;
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 5px 18px #142c5012;
-            text-align: left;
+            padding: 30px;
+            background: var(--card);
+            border: 1px solid #ffffff12;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--secondary);
+        }
+
+        .project-number {
+            font-size: 35px;
+            margin-bottom: 15px;
         }
 
         .project-card h3 {
@@ -216,73 +327,115 @@
         }
 
         .project-card p {
-            color: #53627b;
-            margin-bottom: 15px;
+            color: var(--muted);
+            font-size: 15px;
         }
 
-        .tag {
+        .project-tag {
             display: inline-block;
-            background: #e5edff;
-            color: #1248a0;
-            padding: 5px 12px;
+            color: var(--secondary);
+            background: #22d3ee12;
+            padding: 5px 10px;
             border-radius: 20px;
-            font-size: 13px;
-            margin: 4px;
+            font-size: 12px;
+            margin-top: 18px;
         }
 
-        .contact {
+        /* Contact */
+        .contact-box {
+            max-width: 750px;
+            margin: auto;
             text-align: center;
-            background: #0b2041;
-            color: white;
+            padding: 45px 25px;
+            background: linear-gradient(135deg, #7c3aed22, #0891b222);
+            border: 1px solid #a78bfa33;
+            border-radius: 25px;
         }
 
-        .contact p {
-            color: #dce7ff;
-            margin-bottom: 25px;
+        .contact-box p {
+            color: var(--muted);
+            margin: 15px 0 25px;
         }
 
         footer {
-            background: #07152d;
+            padding: 28px 8%;
             text-align: center;
-            padding: 24px;
-            color: #dce7ff;
+            color: var(--muted);
+            border-top: 1px solid #ffffff12;
         }
 
-        footer .version {
-            color: #ffca18;
+        footer strong {
+            color: var(--primary);
+        }
+
+        footer small {
+            display: block;
             margin-top: 5px;
-            font-size: 14px;
         }
 
-        @media (max-width: 600px) {
+        /* Mobile responsive */
+        @media (max-width: 650px) {
             nav {
-                justify-content: center;
+                flex-direction: column;
+                gap: 15px;
+                padding: 16px 5%;
             }
 
             nav ul {
                 justify-content: center;
-                gap: 15px;
+                flex-wrap: wrap;
+                gap: 14px;
             }
 
             .hero {
-                padding: 50px 7%;
                 text-align: center;
+                padding: 65px 6%;
+                gap: 25px;
             }
 
-            .hero-art {
-                padding: 10px;
+            .hero-content {
+                flex-basis: 100%;
             }
 
-            .hero h2 {
-                font-size: 24px;
+            .hero p {
+                margin-left: auto;
+                margin-right: auto;
             }
 
-            .section-title {
-                font-size: 29px;
+            .buttons {
+                justify-content: center;
             }
 
-            .project-card {
-                padding: 23px;
+            .profile-art {
+                flex-basis: 100%;
+                min-height: 290px;
+            }
+
+            .orbit {
+                width: 235px;
+                height: 235px;
+            }
+
+            .avatar {
+                width: 175px;
+                height: 175px;
+                font-size: 70px;
+            }
+
+            .float-one {
+                right: 0;
+            }
+
+            .float-two {
+                left: 0;
+            }
+
+            section.content-section {
+                padding: 65px 6%;
+            }
+
+            .about-box {
+                padding: 25px;
             }
         }
     </style>
@@ -292,7 +445,7 @@
 
     <!-- Navigation -->
     <nav>
-        <div class="logo">∞ Dev<span>Ops</span></div>
+        <a href="#home" class="logo">D<span>evi.</span></a>
 
         <ul>
             <li><a href="#home">Home</a></li>
@@ -303,127 +456,162 @@
         </ul>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
+    <!-- Hero -->
+    <header class="hero" id="home">
         <div class="hero-content">
-            <h1>Hello, I'm <span>Rajesh</span></h1>
-            <h2>Aspiring DevOps Engineer</h2>
+            <div class="tagline">✨ Welcome to my portfolio</div>
+
+            <h1>Hello, I'm <span class="gradient-text">Devi</span></h1>
+
+            <h2>Creative Mind. Bright Future.</h2>
 
             <p>
-                Automating Deployments<br>
-                Building Cloud Solutions<br>
-                Bridging Development and Operations
+                Welcome to my personal space on the web.
+                I believe in continuous learning, creativity,
+                and turning ideas into meaningful experiences.
             </p>
 
-            <a href="#projects" class="btn">Explore My Projects →</a>
+            <div class="buttons">
+                <a href="#projects" class="btn btn-primary">
+                    Explore My Work ↗
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Let's Connect
+                </a>
+            </div>
         </div>
 
-        <div class="hero-art">
-            <div class="infinity">∞</div>
-            <h3>DEV + OPS = INNOVATION</h3>
-            <div class="tools">☁️ 🐳 ⚙️</div>
-            <h3>AWS · Linux · Jenkins</h3>
+        <div class="profile-art">
+            <div class="orbit">
+                <div class="avatar">D</div>
+            </div>
+
+            <div class="floating float-one">✨ Creative</div>
+            <div class="floating float-two">🚀 Growing Every Day</div>
         </div>
-    </section>
+    </header>
 
-    <!-- Skills Section -->
-    <section class="skills" id="skills">
-        <h2 class="section-title">My DevOps Skills</h2>
+    <!-- About -->
+    <section class="content-section" id="about">
+        <div class="section-heading">
+            <small>Get to know me</small>
+            <h2>About <span class="gradient-text">Me</span></h2>
+        </div>
 
-        <div class="skill-grid">
-            <div class="skill-card">
-                <div class="skill-icon">☁️</div>
-                <h3>AWS</h3>
-                <p>Cloud fundamentals, EC2 and server management.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-icon">🐧</div>
-                <h3>Linux</h3>
-                <p>Linux commands, permissions and administration.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-icon">⚙️</div>
-                <h3>Jenkins</h3>
-                <p>CI/CD pipelines and automated builds.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-icon">🐳</div>
-                <h3>Docker</h3>
-                <p>Container basics and application deployment.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-icon">☸️</div>
-                <h3>Kubernetes</h3>
-                <p>Container orchestration fundamentals.</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-icon">🔧</div>
-                <h3>Git & Maven</h3>
-                <p>Source control and Java project builds.</p>
-            </div>
+        <div class="about-box">
+            <p>
+                Hi! I'm Devi. I enjoy discovering new ideas,
+                learning new skills, and exploring opportunities
+                to grow personally and professionally.
+                This portfolio is a place to share my interests,
+                showcase my work, and connect with new people.
+            </p>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <h2 class="section-title">About Me</h2>
+    <!-- Skills -->
+    <section class="content-section" id="skills">
+        <div class="section-heading">
+            <small>What I bring</small>
+            <h2>My <span class="gradient-text">Strengths</span></h2>
+            <p>Qualities that help me learn, create, and grow.</p>
+        </div>
 
-        <p>
-            Hello! My name is Devi. I am learning DevOps engineering
-            through hands-on practice with AWS, Linux, Git, Maven,
-            Jenkins and CI/CD pipelines. I am interested in cloud
-            technologies, automation and reliable application deployment.
-            I am continuously improving my technical skills by building
-            practical projects.
-        </p>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>Creativity</h3>
+                <p>Enjoying new ideas and exploring fresh perspectives.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">📚</div>
+                <h3>Learning</h3>
+                <p>Building knowledge and developing new abilities.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🤝</div>
+                <h3>Teamwork</h3>
+                <p>Respecting ideas and working well with others.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🌟</div>
+                <h3>Positive Mindset</h3>
+                <p>Staying motivated and looking for ways to improve.</p>
+            </div>
+        </div>
     </section>
 
-    <!-- Projects Section -->
-    <section class="projects" id="projects">
-        <h2 class="section-title">My Projects</h2>
+    <!-- Projects -->
+    <section class="content-section" id="projects">
+        <div class="section-heading">
+            <small>My highlights</small>
+            <h2>Featured <span class="gradient-text">Projects</span></h2>
+            <p>A few examples of things I enjoy exploring.</p>
+        </div>
 
-        <div class="project-card">
-            <h3>🚀 Jenkins CI/CD Pipeline</h3>
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-number">💻</div>
+                <h3>Personal Website</h3>
+                <p>
+                    A responsive personal website designed to share
+                    information, interests, and achievements.
+                </p>
+                <span class="project-tag">HTML · CSS</span>
+            </article>
+
+            <article class="project-card">
+                <div class="project-number">🎯</div>
+                <h3>Personal Goals</h3>
+                <p>
+                    A collection of learning goals and milestones
+                    focused on personal and professional growth.
+                </p>
+                <span class="project-tag">Learning · Growth</span>
+            </article>
+
+            <article class="project-card">
+                <div class="project-number">🌈</div>
+                <h3>Creative Ideas</h3>
+                <p>
+                    Exploring visual design, fresh concepts,
+                    and new ways to express ideas.
+                </p>
+                <span class="project-tag">Creativity · Design</span>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="content-section" id="contact">
+        <div class="contact-box">
+            <div class="section-heading">
+                <small>Say hello</small>
+                <h2>Let's <span class="gradient-text">Connect</span></h2>
+            </div>
 
             <p>
-                Built a Jenkins pipeline to clone application source code
-                from GitHub, build the Java web application with Maven,
-                generate a WAR artifact and deploy it to an Apache Tomcat
-                server.
+                Have an idea or want to get in touch?
+                I'd be happy to hear from you.
             </p>
 
-            <span class="tag">GitHub</span>
-            <span class="tag">Jenkins</span>
-            <span class="tag">Maven</span>
-            <span class="tag">Apache Tomcat</span>
-            <span class="tag">AWS EC2</span>
+            <!-- Replace with Devi's real email address -->
+            <a href="mailto:your-email@example.com"
+               class="btn btn-primary">
+                Send Me an Email ✉
+            </a>
         </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <h2 class="section-title">Let's Connect</h2>
-
-        <p>
-            Interested in DevOps, Cloud and Automation opportunities.
-        </p>
-
-        <!-- Replace this with your real email address -->
-        <a href="mailto:your-email@example.com" class="btn">
-            Contact Me
-        </a>
     </section>
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 devi | DevOps Portfolio</p>
-        <p class="version">Version 3.0</p>
-        <p>Keep Learning. Keep Building. 🚀</p>
+        <p>Made with ♥ by <strong>Devi</strong></p>
+        <small>© 2026 Devi | Portfolio Version 1.0</small>
+        <small>Keep Learning. Keep Growing. ✨</small>
     </footer>
 
 </body>
