@@ -374,7 +374,7 @@
         <h2 class="section-title">About Me</h2>
 
         <p>
-            Hello! My name is Rajesh. I am learning DevOps engineering
+            Hello! My name is Devi. I am learning DevOps engineering
             through hands-on practice with AWS, Linux, Git, Maven,
             Jenkins and CI/CD pipelines. I am interested in cloud
             technologies, automation and reliable application deployment.
