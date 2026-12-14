@@ -398,7 +398,7 @@
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 Rajesh | DevOps Portfolio</p>
+        <p>© 2026 Devi | DevOps Portfolio</p>
         <p>Keep Learning. Keep Building. 🚀</p>
     </footer>
 
