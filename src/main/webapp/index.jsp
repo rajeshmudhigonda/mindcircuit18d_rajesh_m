@@ -422,7 +422,7 @@
     <!-- Footer -->
     <footer>
         <p>© 2026 devi | DevOps Portfolio</p>
-        <p class="version">Version 33.0</p>
+        <p class="version">Version 3.0</p>
         <p>Keep Learning. Keep Building. 🚀</p>
     </footer>
 
