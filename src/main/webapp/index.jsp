@@ -2,52 +2,56 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Devi Portfolio</title>
+    <title>Rajesh Portfolio</title>
 
     <style>
         body {
             font-family: Arial, sans-serif;
-            background: #fce4ec;
+            background: #f0f4ff;
             text-align: center;
             margin: 0;
         }
 
         header {
-            background: #880e4f;
+            background: #283593;
             color: white;
-            padding: 30px;
+            padding: 35px;
         }
 
         section {
-            padding: 20px;
+            padding: 25px;
         }
 
         .card {
             background: white;
-            padding: 20px;
+            padding: 22px;
             margin: 20px auto;
-            max-width: 400px;
-            border-radius: 12px;
-            box-shadow: 0 4px 10px #00000015;
+            max-width: 420px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #00000020;
+        }
+
+        .card h2 {
+            color: #283593;
         }
 
         button {
-            background: #880e4f;
+            background: #3949ab;
             color: white;
-            padding: 10px 20px;
+            padding: 12px 24px;
             border: none;
-            border-radius: 5px;
+            border-radius: 8px;
             cursor: pointer;
         }
 
         button:hover {
-            background: #ad1457;
+            background: #1a237e;
         }
 
         footer {
-            background: #880e4f;
+            background: #283593;
             color: white;
-            padding: 10px;
+            padding: 12px;
         }
     </style>
 </head>
@@ -55,42 +59,42 @@
 <body>
 
     <header>
-        <h1>Hello, I'm Devi</h1>
-        <p>Welcome to My Portfolio</p>
+        <h1>Hi, I'm Rajesh</h1>
+        <p>Aspiring AWS DevOps Engineer</p>
     </header>
 
     <section>
 
         <div class="card">
             <h2>About Me</h2>
-            <p>Hello! I am Devi. I am passionate about learning
-            new skills and developing my career.</p>
+            <p>I am learning AWS DevOps and improving my
+            technical skills through practical projects.</p>
         </div>
 
         <div class="card">
-            <h2>My Skills</h2>
-            <p>HTML | CSS | JavaScript | Communication</p>
+            <h2>Technical Skills</h2>
+            <p>Linux | Git | AWS | Jenkins | Maven | HTML</p>
         </div>
 
         <div class="card">
             <h2>My Projects</h2>
-            <p>Personal Portfolio Website</p>
-            <p>Web Design Project</p>
+            <p>AWS EC2 Server Setup</p>
+            <p>Jenkins CI/CD Pipeline</p>
         </div>
 
         <div class="card">
             <h2>Contact Me</h2>
-            <p>Email: devi@example.com</p>
+            <p>Email: rajesh@example.com</p>
 
-            <button onclick="alert('Thank you for visiting my portfolio!')">
-                Contact Me
+            <button onclick="alert('Thanks for visiting my website!')">
+                Say Hello
             </button>
         </div>
 
     </section>
 
     <footer>
-        <p>Copyright 2026 Devi Portfolio</p>
+        <p>© 2026 Rajesh | My Portfolio</p>
     </footer>
 
 </body>
