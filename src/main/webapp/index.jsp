@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rajesh | Portfolio</title>
+    <title>Rajesh | DevOps Portfolio</title>
 
     <style>
         * {
@@ -15,41 +15,46 @@
 
         body {
             font-family: Arial, sans-serif;
-            background: #f1f5f9;
+            background: #f8fafc;
             color: #1e293b;
             line-height: 1.6;
         }
 
         header {
-            background: linear-gradient(135deg, #0f172a, #2563eb);
+            background: #0f172a;
             color: white;
+            padding: 65px 20px;
             text-align: center;
-            padding: 70px 20px;
         }
 
         header h1 {
-            font-size: 40px;
+            font-size: 38px;
             margin-bottom: 10px;
         }
 
         header p {
-            margin-bottom: 20px;
+            color: #cbd5e1;
+            margin-bottom: 22px;
         }
 
         .btn {
             display: inline-block;
-            background: white;
-            color: #1d4ed8;
-            padding: 10px 22px;
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 11px 22px;
+            border-radius: 6px;
             text-decoration: none;
-            border-radius: 25px;
             font-weight: bold;
         }
 
+        .btn:hover {
+            background: #7dd3fc;
+        }
+
         nav {
-            background: #0f172a;
+            background: #1e293b;
+            padding: 14px;
             text-align: center;
-            padding: 15px;
         }
 
         nav a {
@@ -58,40 +63,58 @@
             margin: 0 12px;
         }
 
+        nav a:hover {
+            color: #38bdf8;
+        }
+
         section {
-            max-width: 850px;
+            max-width: 900px;
             margin: auto;
             padding: 40px 20px;
             text-align: center;
         }
 
         h2 {
-            color: #2563eb;
+            color: #0284c7;
             margin-bottom: 20px;
         }
 
         .card {
             background: white;
-            padding: 20px;
-            margin: 15px 0;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px #00000010;
+            padding: 22px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #0000000d;
+        }
+
+        .card h3 {
+            margin-bottom: 8px;
         }
 
         .skills span {
             display: inline-block;
-            background: #dbeafe;
-            color: #1d4ed8;
-            padding: 8px 15px;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 8px 14px;
             margin: 5px;
-            border-radius: 20px;
+            border-radius: 5px;
+        }
+
+        #contact {
+            background: #e0f2fe;
+            max-width: none;
+        }
+
+        #contact .card {
+            max-width: 600px;
+            margin: auto;
         }
 
         footer {
             background: #0f172a;
             color: white;
-            text-align: center;
             padding: 18px;
+            text-align: center;
         }
 
         @media (max-width: 600px) {
@@ -101,7 +124,7 @@
 
             nav a {
                 display: inline-block;
-                margin: 5px;
+                margin: 5px 8px;
             }
         }
     </style>
@@ -110,9 +133,9 @@
 <body>
 
     <header>
-        <h1>Hello, I'm Rajesh</h1>
-        <p>Aspiring DevOps Engineer | AWS | Linux | Jenkins</p>
-        <a href="#contact" class="btn">Contact Me</a>
+        <h1>Hi, I'm Rajesh 👋</h1>
+        <p>Aspiring DevOps Engineer | AWS | Linux | CI/CD</p>
+        <a href="#contact" class="btn">Let's Connect</a>
     </header>
 
     <nav>
@@ -126,20 +149,21 @@
         <h2>About Me</h2>
         <div class="card">
             <p>
-                I am learning DevOps and Cloud Computing.
-                I enjoy working with Linux, AWS, Git, Jenkins
-                and Maven. My goal is to become a skilled
-                DevOps Engineer.
+                I am passionate about Cloud Computing and DevOps.
+                I practice Linux, AWS, Git, Jenkins and Maven.
+                My goal is to automate application builds and
+                deployments and grow as a DevOps Engineer.
             </p>
         </div>
     </section>
 
     <section id="skills">
-        <h2>My Skills</h2>
+        <h2>Technical Skills</h2>
         <div class="card skills">
             <span>AWS</span>
             <span>Linux</span>
-            <span>Git & GitHub</span>
+            <span>Git</span>
+            <span>GitHub</span>
             <span>Jenkins</span>
             <span>Maven</span>
             <span>Tomcat</span>
@@ -151,13 +175,18 @@
         <h2>My Projects</h2>
 
         <div class="card">
-            <h3>AWS EC2 Server</h3>
-            <p>Created and managed a cloud server using AWS EC2.</p>
+            <h3>☁️ AWS EC2 Server</h3>
+            <p>Practiced launching cloud servers and managing them using SSH.</p>
         </div>
 
         <div class="card">
-            <h3>Jenkins CI/CD Pipeline</h3>
-            <p>Built a Java application using Maven and practiced deployment to Tomcat.</p>
+            <h3>⚙️ Jenkins CI/CD</h3>
+            <p>Configured a Jenkins job to fetch code from GitHub and build it with Maven.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Tomcat Deployment</h3>
+            <p>Practiced deploying a Java WAR application to Apache Tomcat.</p>
         </div>
     </section>
 
@@ -174,7 +203,8 @@
     </section>
 
     <footer>
-        <p>&copy; 2026 Rajesh | My Portfolio</p>
+        <p>© 2026 Rajesh | DevOps Portfolio</p>
+        <p>Keep Learning. Keep Building.</p>
     </footer>
 
 </body>
