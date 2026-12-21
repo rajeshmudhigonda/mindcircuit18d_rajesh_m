@@ -2,35 +2,36 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Devi Portfolio</title>
+    <title>Rajesh Portfolio</title>
+
     <style>
         body {
             font-family: Arial, sans-serif;
+            background: #eaf2f8;
             text-align: center;
-            background: #f3e8ff;
             margin: 0;
         }
 
         header {
-            background: #6c3483;
+            background: #154360;
             color: white;
             padding: 30px;
         }
 
         section {
-            padding: 30px;
+            padding: 20px;
         }
 
         .card {
             background: white;
-            margin: 20px auto;
             padding: 20px;
+            margin: 20px auto;
             max-width: 400px;
             border-radius: 10px;
         }
 
         button {
-            background: #6c3483;
+            background: #154360;
             color: white;
             padding: 10px 20px;
             border: none;
@@ -39,9 +40,9 @@
         }
 
         footer {
-            background: #6c3483;
+            background: #154360;
             color: white;
-            padding: 15px;
+            padding: 10px;
         }
     </style>
 </head>
@@ -49,32 +50,40 @@
 <body>
 
     <header>
-        <h1>Hi, I'm Devi</h1>
+        <h1>Hello, I'm Rajesh</h1>
         <p>Welcome to My Portfolio</p>
     </header>
 
     <section>
+
         <div class="card">
             <h2>About Me</h2>
-            <p>Hello! I'm Devi. Welcome to my personal website.</p>
+            <p>I am learning AWS DevOps and web development.</p>
         </div>
 
         <div class="card">
             <h2>My Skills</h2>
-            <p>HTML | CSS | JavaScript</p>
+            <p>Linux | Git | AWS | Jenkins | HTML</p>
+        </div>
+
+        <div class="card">
+            <h2>My Projects</h2>
+            <p>AWS EC2 and Jenkins CI/CD Pipeline</p>
         </div>
 
         <div class="card">
             <h2>Contact Me</h2>
-            <p>Email: devi@example.com</p>
-            <button onclick="alert('Thank you for visiting!')">
-                Say Hello
+            <p>Email: rajesh@example.com</p>
+
+            <button onclick="alert('Thank you for visiting my portfolio!')">
+                Contact Me
             </button>
         </div>
+
     </section>
 
     <footer>
-        <p>© 2026 Devi Portfolio</p>
+        <p>Copyright 2026 Rajesh Portfolio</p>
     </footer>
 
 </body>
