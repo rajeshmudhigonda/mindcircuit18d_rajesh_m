@@ -7,49 +7,50 @@
     <style>
         body {
             font-family: Arial, sans-serif;
-            background: #f0f4ff;
+            background: #e8f5e9;
             text-align: center;
             margin: 0;
         }
 
         header {
-            background: #283593;
+            background: #2e7d32;
             color: white;
-            padding: 35px;
+            padding: 32px;
         }
 
         section {
-            padding: 25px;
+            padding: 20px;
         }
 
         .card {
             background: white;
-            padding: 22px;
+            padding: 20px;
             margin: 20px auto;
             max-width: 420px;
-            border-radius: 15px;
-            box-shadow: 0 4px 12px #00000020;
+            border-radius: 12px;
+            border: 1px solid #c8e6c9;
+            box-shadow: 0 3px 8px #00000015;
         }
 
         .card h2 {
-            color: #283593;
+            color: #2e7d32;
         }
 
         button {
-            background: #3949ab;
+            background: #388e3c;
             color: white;
-            padding: 12px 24px;
+            padding: 11px 22px;
             border: none;
-            border-radius: 8px;
+            border-radius: 6px;
             cursor: pointer;
         }
 
         button:hover {
-            background: #1a237e;
+            background: #1b5e20;
         }
 
         footer {
-            background: #283593;
+            background: #2e7d32;
             color: white;
             padding: 12px;
         }
@@ -59,34 +60,34 @@
 <body>
 
     <header>
-        <h1>Hi, I'm Rajesh</h1>
-        <p>Aspiring AWS DevOps Engineer</p>
+        <h1>Hello, I'm Rajesh</h1>
+        <p>AWS DevOps Learner | Future DevOps Engineer</p>
     </header>
 
     <section>
 
         <div class="card">
             <h2>About Me</h2>
-            <p>I am learning AWS DevOps and improving my
-            technical skills through practical projects.</p>
+            <p>I am passionate about technology and learning
+            new DevOps tools.</p>
         </div>
 
         <div class="card">
-            <h2>Technical Skills</h2>
-            <p>Linux | Git | AWS | Jenkins | Maven | HTML</p>
+            <h2>My Skills</h2>
+            <p>Linux | Git | AWS | Jenkins | Maven</p>
         </div>
 
         <div class="card">
             <h2>My Projects</h2>
-            <p>AWS EC2 Server Setup</p>
-            <p>Jenkins CI/CD Pipeline</p>
+            <p>EC2 Server Management</p>
+            <p>Automated Jenkins Build</p>
         </div>
 
         <div class="card">
             <h2>Contact Me</h2>
             <p>Email: rajesh@example.com</p>
 
-            <button onclick="alert('Thanks for visiting my website!')">
+            <button onclick="alert('Hello! Thanks for visiting.')">
                 Say Hello
             </button>
         </div>
@@ -94,7 +95,7 @@
     </section>
 
     <footer>
-        <p>© 2026 Rajesh | My Portfolio</p>
+        <p>© 2026 Rajesh Portfolio</p>
     </footer>
 
 </body>
